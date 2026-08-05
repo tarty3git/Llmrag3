@@ -1,0 +1,35 @@
+version: '3.8'
+
+services:
+  # Spring Boot SDDE Web App
+  sdde-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8080:8080"
+    environment:
+      - SPRING_DATASOURCE_URL=jdbc:h2:mem:sdmdb;DB_CLOSE_DELAY=-1
+      - SPRING_DATASOURCE_USERNAME=sa
+      - SPRING_DATASOURCE_PASSWORD=password
+    volumes:
+      - ./polling_folder:/app/polling_folder
+      - ./uploaded_documents:/app/uploaded_documents
+    depends_on:
+      - rag-service
+
+  # Python Flask RAG Service
+  rag-service:
+    build:
+      context: .
+      dockerfile: Dockerfile.rag
+    ports:
+      - "5000:5000"
+    environment:
+      - MODEL_CHAT=llama3.2:latest
+      - MODEL_EMBED=nomic-embed-text
+      - OLLAMA_HOST=http://host.docker.internal:11434
+    volumes:
+      - ./rag_uploads:/app/rag_uploads
+      - ./faiss_index.index:/app/faiss_index.index
+      - ./faiss_metadata.json:/app/faiss_metadata.json

@@ -1,0 +1,28 @@
+# Maven Build Artifacts
+/target/
+*.class
+*.jar
+*.war
+*.ear
+*.rar
+
+# Python Environment and Index Artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+env/
+venv/
+/rag_uploads/
+/uploaded_documents/
+/polling_folder/
+/faiss_index.index
+/faiss_metadata.json
+/logs/
+*.log
+
+# OS Metadata
+.DS_Store
+Thumbs.db

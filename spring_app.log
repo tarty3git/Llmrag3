@@ -1,0 +1,47 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.4)
+
+2026-08-04T22:19:38.149Z  INFO 113567 --- [sdm] [           main] com.cth.sdm.SdmApplication               : Starting SdmApplication v1.0.0 using Java 21.0.10 with PID 113567 (/app/target/sdm-1.0.0.jar started by jules in /app)
+2026-08-04T22:19:38.155Z DEBUG 113567 --- [sdm] [           main] com.cth.sdm.SdmApplication               : Running with Spring Boot v3.2.4, Spring v6.1.5
+2026-08-04T22:19:38.156Z  INFO 113567 --- [sdm] [           main] com.cth.sdm.SdmApplication               : No active profile set, falling back to 1 default profile: "default"
+2026-08-04T22:19:39.658Z  INFO 113567 --- [sdm] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-08-04T22:19:39.760Z  INFO 113567 --- [sdm] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 91 ms. Found 4 JPA repository interfaces.
+2026-08-04T22:19:40.532Z  INFO 113567 --- [sdm] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-08-04T22:19:40.549Z  INFO 113567 --- [sdm] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-08-04T22:19:40.549Z  INFO 113567 --- [sdm] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.19]
+2026-08-04T22:19:40.593Z  INFO 113567 --- [sdm] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-08-04T22:19:40.594Z  INFO 113567 --- [sdm] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2179 ms
+2026-08-04T22:19:40.636Z  INFO 113567 --- [sdm] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-08-04T22:19:41.193Z  INFO 113567 --- [sdm] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:sdmdb user=SA
+2026-08-04T22:19:41.197Z  INFO 113567 --- [sdm] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-08-04T22:19:41.220Z  INFO 113567 --- [sdm] [           main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:sdmdb'
+2026-08-04T22:19:41.426Z  INFO 113567 --- [sdm] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-08-04T22:19:41.509Z  INFO 113567 --- [sdm] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-08-04T22:19:41.556Z  INFO 113567 --- [sdm] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-08-04T22:19:41.877Z  INFO 113567 --- [sdm] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-08-04T22:19:41.948Z  WARN 113567 --- [sdm] [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-08-04T22:19:43.065Z  INFO 113567 --- [sdm] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-08-04T22:19:43.152Z  INFO 113567 --- [sdm] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-08-04T22:19:44.054Z  WARN 113567 --- [sdm] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-08-04T22:19:44.082Z  WARN 113567 --- [sdm] [           main] .s.s.UserDetailsServiceAutoConfiguration :
+
+Using generated security password: 02bce34b-82e7-4e4f-bb20-e1a5603f5a31
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-08-04T22:19:44.260Z  INFO 113567 --- [sdm] [           main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+2026-08-04T22:19:44.520Z  INFO 113567 --- [sdm] [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@765e5a55, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@22cca101, org.springframework.security.web.context.SecurityContextHolderFilter@386d41cb, org.springframework.security.web.header.HeaderWriterFilter@643f8ebe, org.springframework.web.filter.CorsFilter@1722ede1, org.springframework.security.web.authentication.logout.LogoutFilter@5799b8a2, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@4cb939d5, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@30b0f674, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@307ba188, org.springframework.security.web.access.ExceptionTranslationFilter@5f815f93, org.springframework.security.web.access.intercept.AuthorizationFilter@adbc3bc]
+2026-08-04T22:19:44.920Z  INFO 113567 --- [sdm] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-08-04T22:19:44.939Z  INFO 113567 --- [sdm] [           main] com.cth.sdm.SdmApplication               : Started SdmApplication in 7.528 seconds (process running for 8.269)
+2026-08-04T22:25:04.384Z  INFO 113567 --- [sdm] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-08-04T22:25:04.386Z  INFO 113567 --- [sdm] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-08-04T22:25:04.392Z  INFO 113567 --- [sdm] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 5 ms
+2026-08-04T22:37:34.983Z  INFO 113567 --- [sdm] [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-08-04T22:37:34.987Z  INFO 113567 --- [sdm] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-08-04T22:37:34.992Z  INFO 113567 --- [sdm] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
